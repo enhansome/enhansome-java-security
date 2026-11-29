@@ -21,7 +21,7 @@
                 "open_issues": 51,
                 "owner": "jwtk",
                 "repo": "jjwt",
-                "stars": 11147,
+                "stars": 11148,
                 "topics": [
                   "hacktoberfest",
                   "jackson",
@@ -60,7 +60,7 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T00:34:14Z",
-                "open_issues": 1566,
+                "open_issues": 1568,
                 "owner": "spring-projects",
                 "repo": "spring-security",
                 "stars": 9671,
@@ -90,7 +90,7 @@
                 "open_issues": 545,
                 "owner": "spring-attic",
                 "repo": "spring-security-oauth",
-                "stars": 4677,
+                "stars": 4676,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:26:25.671Z"
@@ -219,7 +219,7 @@
                 "open_issues": 2,
                 "owner": "SonarSource",
                 "repo": "sonarqube",
-                "stars": 11225,
+                "stars": 11228,
                 "topics": [
                   "code-quality",
                   "sonarqube",
@@ -244,7 +244,7 @@
                 "open_issues": 74,
                 "owner": "michenriksen",
                 "repo": "gitrob",
-                "stars": 6193,
+                "stars": 6194,
                 "topics": [
                   "github-api",
                   "golang",
@@ -266,11 +266,11 @@
                 "id": 72889410,
                 "language": "Java",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-11-28T01:51:00Z",
-                "open_issues": 487,
+                "last_commit": "2026-11-28T23:02:15Z",
+                "open_issues": 489,
                 "owner": "spotbugs",
                 "repo": "spotbugs",
-                "stars": 3971,
+                "stars": 3972,
                 "topics": [
                   "code-analysis",
                   "findbugs",
@@ -335,10 +335,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:23:51Z",
-                "open_issues": 890,
+                "open_issues": 889,
                 "owner": "zaproxy",
                 "repo": "zaproxy",
-                "stars": 16311,
+                "stars": 16324,
                 "topics": [
                   "appsec",
                   "dast",
@@ -393,11 +393,11 @@
                 "id": 45247496,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T14:06:44Z",
-                "open_issues": 144,
+                "last_commit": "2026-11-29T12:38:05Z",
+                "open_issues": 142,
                 "owner": "snyk",
                 "repo": "cli",
-                "stars": 5720,
+                "stars": 5719,
                 "topics": [
                   "monitor",
                   "security",
@@ -451,7 +451,7 @@
                 "open_issues": 262,
                 "owner": "cryptomator",
                 "repo": "cryptomator",
-                "stars": 16616,
+                "stars": 16624,
                 "topics": [
                   "cloud-storage",
                   "crypto",
@@ -481,7 +481,7 @@
                 "open_issues": 0,
                 "owner": "tink-crypto",
                 "repo": "tink",
-                "stars": 13525,
+                "stars": 13526,
                 "topics": [
                   "cpp",
                   "crypto",
@@ -611,11 +611,11 @@
                 "id": 31771754,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T14:03:55Z",
-                "open_issues": 45,
+                "last_commit": "2026-11-29T08:29:05Z",
+                "open_issues": 46,
                 "owner": "WebGoat",
                 "repo": "WebGoat",
-                "stars": 9504,
+                "stars": 9505,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:26:25.671Z"
@@ -633,10 +633,10 @@
                 "language": "Java",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-28T20:14:08Z",
-                "open_issues": 155,
+                "open_issues": 157,
                 "owner": "OWASP",
                 "repo": "SecurityShepherd",
-                "stars": 1471,
+                "stars": 1472,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:26:25.671Z"
@@ -678,7 +678,7 @@
                 "open_issues": 0,
                 "owner": "OWASP",
                 "repo": "Benchmark",
-                "stars": 5,
+                "stars": 6,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:26:25.671Z"
@@ -742,7 +742,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:15:10.495Z",
+    "last_updated": "2026-11-29T20:39:15.132Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Java Security Resources 🕶☕🔐",
